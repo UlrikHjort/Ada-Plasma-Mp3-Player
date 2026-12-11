@@ -7,7 +7,7 @@ project Mp3player is
 
    package Compiler is
       for Driver ("C") use "gcc";
-      for Default_Switches ("Ada") use ("-O2", "-gnat2022");
+      for Default_Switches ("Ada") use ("-O2", "-gnat2012");
       for Default_Switches ("C") use ("-O2", "-Wall", "-Wextra", "-std=c11");
    end Compiler;
 

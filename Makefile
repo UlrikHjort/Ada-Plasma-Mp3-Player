@@ -22,7 +22,7 @@ $(C_OBJ): $(C_DIR)/player_bridge.c | $(OBJ_DIR)
 	gcc $(CFLAGS) -c $< -o $@
 
 $(BIN_DIR)/$(MAIN): $(SRC_DIR)/$(MAIN).adb $(SRC_DIR)/c_bridge.ads $(C_OBJ) | $(BIN_DIR)
-	gnatmake -gnat2022 -O2 -aI$(SRC_DIR) -D $(OBJ_DIR) -o $@ $< -largs $(C_OBJ) $(LDLIBS)
+	gnatmake -gnat2012 -O2 -aI$(SRC_DIR) -D $(OBJ_DIR) -o $@ $< -largs $(C_OBJ) $(LDLIBS)
 
 gpr:
 	gprbuild -P $(PROJECT).gpr
